@@ -1,6 +1,6 @@
 # Hardware Refurbishment: Repurposing a 2013 ASUS Desktop as a 24/7 Home Lab Server
 
-**Daniel Fernandez** · Aspiring Systems Administrator · [dfernandez.tech@gmail.com](mailto:dfernandez.tech@gmail.com) · [github.com/dfernandez1185](https://github.com/dfernandez1185)
+**Daniel Fernandez** · Aspiring Systems Administrator · [dferntech.com](https://dferntech.com) · [dfernandez.tech@gmail.com](mailto:dfernandez.tech@gmail.com) · [github.com/dfernandez1185](https://github.com/dfernandez1185)
 
 **Project type:** Personal project (home lab) · **Date:** November 2026 · **Duration:** About 3.5 hours, single session · **Role:** Sole technician: planning, service, testing, documentation · **Status:** Hardware complete · OS install next
 
